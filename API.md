@@ -4,7 +4,7 @@
 - Remove Message
 # Contacts
 - Add Contact
--# Remove Contact
+- Remove Contact
 # Notifications
 - Get Notifications
 - Send Notification
