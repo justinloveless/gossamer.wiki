@@ -1,9 +1,11 @@
 ## Infrastructure
 ### API
-* .NET Core
-* Firebase 
+#### .NET Core
+#### Firebase 
   * (so we can use their authentication methods)
-* Docker
+#### Docker
+Everything should be containerized. Including the dev environments.
+
 
 ### UI
 * Desktop: Electron w/ React
