@@ -22,6 +22,18 @@ Below is a first draft of a schema for the app
   "userid": "",
   "profileImageUrl": ""
 },
+//contacts
+{
+  "userId": "",
+  "contacts": 
+  [
+    {
+      "username": "",
+      "userid": "",
+      "profileImageUrl": ""
+    }
+  ]
+},
 // user chats
 {
   "chatroomId": "",
