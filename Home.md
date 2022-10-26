@@ -6,6 +6,7 @@
 * Docker
 
 ### UI
+* Desktop: Electron w/ React
 * Web: React
 * iOS: Swift
 * Android: Kotlin
